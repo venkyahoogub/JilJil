@@ -1,0 +1,7 @@
+C:\Users\dglenn\MTF_Process\Process_MTF\obj\x64\Debug\Process_MTF.csproj.AssemblyReference.cache
+C:\Users\dglenn\MTF_Process\Process_MTF\obj\x64\Debug\Process_MTF.csproj.CoreCompileInputs.cache
+C:\Users\dglenn\MTF_Process\Process_MTF\bin\x64\Debug\Process_MTF.exe.config
+C:\Users\dglenn\MTF_Process\Process_MTF\bin\x64\Debug\Process_MTF.exe
+C:\Users\dglenn\MTF_Process\Process_MTF\bin\x64\Debug\Process_MTF.pdb
+C:\Users\dglenn\MTF_Process\Process_MTF\obj\x64\Debug\Process_MTF.exe
+C:\Users\dglenn\MTF_Process\Process_MTF\obj\x64\Debug\Process_MTF.pdb

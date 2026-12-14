@@ -1,0 +1,2 @@
+C:\Users\dglenn\MTF_Process\Process_Manual_Files\Scaling_Program\obj\Debug\Scaling_Program.csproj.AssemblyReference.cache
+C:\Users\dglenn\MTF_Process\Process_Manual_Files\Scaling_Program\obj\Debug\Scaling_Program.csproj.CoreCompileInputs.cache

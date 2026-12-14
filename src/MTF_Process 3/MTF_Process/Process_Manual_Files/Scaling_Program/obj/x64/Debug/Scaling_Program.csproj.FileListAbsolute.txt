@@ -1,0 +1,7 @@
+C:\Users\dglenn\MTF_Process\Process_Manual_Files\Scaling_Program\obj\x64\Debug\Scaling_Program.csproj.AssemblyReference.cache
+C:\Users\dglenn\MTF_Process\Process_Manual_Files\Scaling_Program\obj\x64\Debug\Scaling_Program.csproj.CoreCompileInputs.cache
+C:\Users\dglenn\MTF_Process\Process_Manual_Files\Scaling_Program\bin\x64\Debug\Scaling_Program.exe.config
+C:\Users\dglenn\MTF_Process\Process_Manual_Files\Scaling_Program\bin\x64\Debug\Scaling_Program.exe
+C:\Users\dglenn\MTF_Process\Process_Manual_Files\Scaling_Program\bin\x64\Debug\Scaling_Program.pdb
+C:\Users\dglenn\MTF_Process\Process_Manual_Files\Scaling_Program\obj\x64\Debug\Scaling_Program.exe
+C:\Users\dglenn\MTF_Process\Process_Manual_Files\Scaling_Program\obj\x64\Debug\Scaling_Program.pdb

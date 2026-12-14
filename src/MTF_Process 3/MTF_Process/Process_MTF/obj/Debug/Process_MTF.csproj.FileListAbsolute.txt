@@ -1,0 +1,2 @@
+C:\Users\dglenn\MTF_Process\Process_MTF\obj\Debug\Process_MTF.csproj.AssemblyReference.cache
+C:\Users\dglenn\MTF_Process\Process_MTF\obj\Debug\Process_MTF.csproj.CoreCompileInputs.cache

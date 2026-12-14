@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Process_MTF.csproj" Id="bc9021be-c5f8-47c2-a6ab-a476ed602148">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
